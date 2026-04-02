@@ -1,0 +1,116 @@
+.header {
+  background-color: var(--card-bg);
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  transition: background-color 0.3s ease;
+}
+
+.app.dark-mode .header { backdrop-filter: blur(12px); }
+
+.header-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 18px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-left {
+  flex: 1;
+}
+
+.header-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0;
+  color: var(--text-primary);
+}
+
+.header-subtitle {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin: 4px 0 0 0;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.role-selector {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.role-selector label {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.role-dropdown {
+  padding: 10px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background-color: var(--surface-2);
+  color: var(--text-primary);
+  font-size: 14px;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.role-dropdown:hover {
+  border-color: var(--primary-color);
+}
+
+.dark-mode-toggle {
+  background-color: var(--surface-2);
+  border: 1px solid var(--border-color);
+  font-size: 20px;
+  cursor: pointer;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  transition: all 0.25s ease;
+}
+
+.dark-mode-toggle:hover {
+  transform: translateY(-1px);
+  border-color: var(--primary-color);
+}
+
+.header-info {
+  padding: 0 20px 12px;
+  text-align: center;
+}
+
+.role-badge {
+  display: inline-block;
+  padding: 8px 14px;
+  background: linear-gradient(135deg, var(--primary-color), #8b5cf6);
+  color: white;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .header-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .header-title {
+    font-size: 22px;
+  }
+}
